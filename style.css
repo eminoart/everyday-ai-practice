@@ -154,6 +154,10 @@ details .body{padding:0 0 20px;color:var(--ink-2)}
 details table{border-collapse:collapse;width:100%;font-size:.88rem;display:block;overflow-x:auto}
 details td,details th{border:1px solid var(--line);padding:6px 9px;white-space:nowrap;text-align:left}
 details th{background:var(--p-mist)}
+.fcap{font-size:.85rem;color:var(--muted);margin:0 0 10px}
+.fans{border:1px dashed #b9bfd0;border-radius:12px;overflow:hidden}
+.fhead{padding:7px 14px;border-bottom:1px dashed #b9bfd0;font-weight:700;font-size:.8rem;color:var(--muted)}.fhead em{font-style:normal;font-weight:500;margin-left:6px}
+.fans pre{margin:0;padding:12px 14px;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;font:400 .9rem/1.7 "Pretendard Variable",Pretendard,sans-serif;color:var(--ink)}
 
 footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--muted);font-size:.88rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
