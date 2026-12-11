@@ -118,6 +118,25 @@ h3.files-h{margin:0 0 12px;font-size:1rem;letter-spacing:-.01em}
 .pager b{font-size:1.05rem;letter-spacing:-.02em}
 .pager .next{text-align:right}
 
+/* 프롬프트 */
+.pbox{margin-top:30px;border:1px solid var(--line);border-radius:18px;background:#fff;padding:0 18px}
+.pbox>summary{padding:16px 0}
+.pbox .plist{display:grid;gap:12px;padding:0 0 18px}
+.prompt{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--p-mist)}
+.phead{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.pno{font-weight:800;color:var(--p);font-size:.85rem;font-variant-numeric:tabular-nums}
+.psec{font-weight:700;font-size:.88rem;color:var(--ink-2);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.copy{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 10px;font:inherit;font-size:.8rem;font-weight:700;color:var(--ink);cursor:pointer}
+.copy svg{width:14px;height:14px}
+.copy:hover{border-color:var(--p);color:var(--p-d)}
+.copy.ok{background:var(--p);border-color:var(--p);color:#fff}
+.plead{margin:0 0 8px;font-size:.88rem;color:var(--muted)}
+.prompt pre{margin:0;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;background:#fff;border-radius:10px;padding:12px 14px;border:1px solid #ebe6fb;font:500 .92rem/1.65 "Pretendard Variable",Pretendard,sans-serif;color:var(--ink)}
+.prompt code{font:inherit;background:none;padding:0}
+.pchap{padding:56px 0;border-bottom:1px solid var(--line)}
+.pchap h2{margin:0 0 4px;font-size:1.4rem;letter-spacing:-.03em}
+.pchap .plist{display:grid;gap:12px;margin-top:18px}
+
 /* 답 */
 .ans{display:grid;gap:12px}
 details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 20px}
