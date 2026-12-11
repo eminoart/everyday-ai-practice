@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3부 AI가 내 지식을 쓰게 하기 — 「매일 쓰는 AI의 답이 평범할 때」 연습 파일</title>
+<meta name="description" content="자료가 수백 개로 늘면 AI가 스스로 찾고, 잇고, 같은 뜻으로 읽어야 해요. 한 문장을 찾는 질문은 8장, 두 기록을 잇는 질문은 9장, 누구를 셀지 정하는 질문은 10장에서 다루고, 11장에서 내 일에 맞춘 비서 하나로 모아요. 그런 시스템은 회사 몫이라, 여기서는 대화 창에서 흉내 내 보며 따라 해요. 장 순서는 배우는 순서라, 만들 때는 바뀌기도 해요.">
+<meta property="og:title" content="3부 AI가 내 지식을 쓰게 하기 — 「매일 쓰는 AI의 답이 평범할 때」 연습 파일">
+<meta property="og:description" content="자료가 수백 개로 늘면 AI가 스스로 찾고, 잇고, 같은 뜻으로 읽어야 해요. 한 문장을 찾는 질문은 8장, 두 기록을 잇는 질문은 9장, 누구를 셀지 정하는 질문은 10장에서 다루고, 11장에서 내 일에 맞춘 비서 하나로 모아요. 그런 시스템은 회사 몫이라, 여기서는 대화 창에서 흉내 내 보며 따라 해요. 장 순서는 배우는 순서라, 만들 때는 바뀌기도 해요.">
+<meta property="og:image" content="https://eminoart.github.io/everyday-ai-practice/img/hero.jpg">
+<meta name="theme-color" content="#7a5af5">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><i></i><span>매일 쓰는 AI의 답이 평범할 때</span></a>
+<nav class="menu" aria-label="부별 보기"><a href="start.html">시작</a><a href="part1.html">1부</a><a href="part2.html">2부</a><a href="part3.html" class=on>3부</a><a href="end.html">끝</a><a href="answers.html">답 맞춰 보기</a></nav>
+</div></header>
+<section class="phero"><div class="wrap">
+<div class="num">3부</div>
+<h1>AI가 내 지식을 쓰게 하기</h1>
+<p>자료가 수백 개로 늘면 AI가 스스로 찾고, 잇고, 같은 뜻으로 읽어야 해요. 한 문장을 찾는 질문은 8장, 두 기록을 잇는 질문은 9장, 누구를 셀지 정하는 질문은 10장에서 다루고, 11장에서 내 일에 맞춘 비서 하나로 모아요. 그런 시스템은 회사 몫이라, 여기서는 대화 창에서 흉내 내 보며 따라 해요. 장 순서는 배우는 순서라, 만들 때는 바뀌기도 해요.</p>
+<div class="toc"><a href="#ch08">8장 RAG</a><a href="#ch09">9장 지식그래프</a><a href="#ch10">10장 온톨로지</a><a href="#ch11">11장 AI 비서</a></div>
+</div></section>
+<main><section class="chapter" id="ch08"><div class="wrap ch-grid">
+<div class="ch-art"><img src="img/ch08.jpg" alt="8장 간지 그림 — 종이접기 비버" loading="lazy" width="960" height="640"></div>
+<div>
+<div class="ch-no">8장</div>
+<h2 class="ch-title">RAG</h2>
+<p class="ch-sub">AI가 내 문서를 찾아 읽고 답하기</p>
+<p class="q">회사 규정을 물으면 AI는 어디서 답을 가져올까요?</p>
+<ul class="gets"><li>문서 없이 물은 답과 규정 PDF를 올려 물은 답 나란히 보기</li><li>모른다고 하게 하는 세 줄을 붙이고, 답에 적힌 조항을 PDF에서 찾아 맞추기</li><li>옛 판이 섞인 사양서에서 답이 어느 판을 읽었는지 가려내기</li></ul>
+<div class="prep"><span>따라 하기 30분</span><span>3장 다음</span><span>무료 계정으로(올리는 양 제한)</span></div>
+<h3 class="files-h">이 장의 연습 파일 2개</h3>
+<div class="files"><div class="file"><div class="ext web">WEB</div><div><div class="fname">서울시설공단 「취업규칙」</div><div class="fmeta"><span class="tag">[무료] 올림(1)</span>늘 최신판을 받도록 묶음에 넣지 않았어요. 홈페이지 '정보공개' → '사규정보' → '현행규정'에서 받아요.</div></div><a class="dl" href="https://www.sisul.or.kr/open_content/main/govern30/administration/rules.jsp" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12"/></svg>원문</a></div><div class="file"><div class="ext pdf">PDF</div><div><div class="fname">ch08-사양서-묶음.pdf</div><div class="fmeta"><span class="tag">[무료] 올림(1)</span>B. 옛 판이 섞인 사양서에 묻기(2번에 새 프로젝트 '제품 사양'에 올림). 3번 질문 "SG-55A 벽에 걸 수 있어? 소비전력은? 근거 쪽을 달아 줘.", 5번 "2026년 11월 개정 2판에서만 찾아서 다시 답해 줘."</div></div><a class="dl" href="ch08/ch08-사양서-묶음.pdf" download><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12"/></svg>받기</a></div></div>
+<p class="ans-link">따라 해 본 뒤에 <a href="answers.html#a08">8장 답 맞춰 보기</a>를 열어 봐요.</p>
+</div></div></section><section class="chapter" id="ch09"><div class="wrap ch-grid">
+<div class="ch-art"><img src="img/ch09.jpg" alt="9장 간지 그림 — 종이접기 비버" loading="lazy" width="960" height="640"></div>
+<div>
+<div class="ch-no">9장</div>
+<h2 class="ch-title">지식그래프</h2>
+<p class="ch-sub">흩어진 정보를 관계로 이어 두기</p>
+<p class="q">소개해 준 분이 전에 무엇을 샀는지, AI가 따라갈 수 있을까요?</p>
+<ul class="gets"><li>상담 메모를 세 칸 표로 받고, 줄 번호로 원문과 맞춰 보기</li><li>메모만으로는 멈추는 관계 질문에 계약 기록을 더해 다시 묻기</li><li>GraphRAG가 맞는 질문과 RAG로 충분한 질문 가르기</li></ul>
+<div class="prep"><span>따라 하기 25분(그림까지 하면 30분)</span><span>8장 다음(2장 다음에 바로 읽어도 돼요)</span><span>무료 계정으로</span></div>
+<h3 class="files-h">이 장의 연습 파일 2개</h3>
+<div class="files"><div class="file"><div class="ext txt">TXT</div><div><div class="fname">ch09-상담메모-3월.txt</div><div class="fmeta"><span class="tag">[무료] 붙여 넣음</span>A. 상담 메모에서 점과 선 뽑기(1번). B는 같은 대화에 이어서. 10장 A에서 다시 씀</div></div><a class="dl" href="ch09/ch09-상담메모-3월.txt" download><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12"/></svg>받기</a></div><div class="file"><div class="ext xlsx">XLSX</div><div><div class="fname">ch09-계약기록.xlsx</div><div class="fmeta"><span class="tag">[무료] 올림(1)</span>B. 계약 기록을 더해 다시 묻기(2번 올림, 3번 부탁 "'계약기록' 시트를 보고 다시 답해 줘." + 1번과 같은 질문). 10장 A에서 다시 씀</div></div><a class="dl" href="ch09/ch09-계약기록.xlsx" download><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12"/></svg>받기</a></div></div>
+<p class="ans-link">따라 해 본 뒤에 <a href="answers.html#a09">9장 답 맞춰 보기</a>를 열어 봐요.</p>
+</div></div></section><section class="chapter" id="ch10"><div class="wrap ch-grid">
+<div class="ch-art"><img src="img/ch10.jpg" alt="10장 간지 그림 — 종이접기 비버" loading="lazy" width="960" height="640"></div>
+<div>
+<div class="ch-no">10장</div>
+<h2 class="ch-title">온톨로지</h2>
+<p class="ch-sub">낱말의 뜻과 규칙을 AI와 맞추기</p>
+<p class="q">AI와 나는 &#x27;고객&#x27;을 같은 뜻으로 쓰고 있을까요?</p>
+<ul class="gets"><li>종류·관계·규칙으로 읽는 온톨로지와 지식그래프의 차이</li><li>&#x27;고객&#x27;의 뜻을 건네기 전과 뒤의 목록을 견주고, 내 일의 낱말 셋 적어 두기</li><li>(선택) 거래처·연체 기준을 건넨 뒤, 청구 뒤 지난 날수 한 줄은 내가 세어 보기</li></ul>
+<div class="prep"><span>따라 하기 15분(선택 15분 더)</span><span>9장 다음</span><span>무료 계정, 9장 연습 파일 함께</span></div>
+<h3 class="files-h">이 장의 연습 파일 2개</h3>
+<div class="files"><div class="file"><div class="ext txt">TXT</div><div><div class="fname">ch10-낱말뜻-세줄.txt</div><div class="fmeta"><span class="tag">[무료] 붙여 넣음</span>A. '고객'의 뜻 세 줄 건네기, B(선택)의 두 규칙</div></div><a class="dl" href="ch10/ch10-낱말뜻-세줄.txt" download><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12"/></svg>받기</a></div><div class="file"><div class="ext xlsx">XLSX</div><div><div class="fname">ch10-거래내역-세금계산서.xlsx</div><div class="fmeta"><span class="tag">[무료] 올림(1, B)</span>B(선택). 거래처와 연체를 회사 기준으로 맞추기</div></div><a class="dl" href="ch10/ch10-거래내역-세금계산서.xlsx" download><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12"/></svg>받기</a></div></div>
+<p class="ans-link">따라 해 본 뒤에 <a href="answers.html#a10">10장 답 맞춰 보기</a>를 열어 봐요.</p>
+</div></div></section><section class="chapter" id="ch11"><div class="wrap ch-grid">
+<div class="ch-art"><img src="img/ch11.jpg" alt="11장 간지 그림 — 종이접기 비버" loading="lazy" width="960" height="640"></div>
+<div>
+<div class="ch-no">11장</div>
+<h2 class="ch-title">AI 비서</h2>
+<p class="ch-sub">앞에서 건넨 것을 한곳에 모으기</p>
+<p class="q">나를 아는 AI 비서는 사는 걸까요, 키우는 걸까요?</p>
+<ul class="gets"><li>지침·역할·낱말 뜻을 프로젝트 하나에 모아, 처음 여는 대화와 견주기</li><li>비서가 모르는 입금 약속 한 줄을 건네고, 할 일이 어떻게 바뀌는지 보기</li><li>메모리 화면에서 비서가 담아 둔 것을 확인하고 덜어 내기</li></ul>
+<div class="prep"><span>따라 하기 25분</span><span>10장 다음</span><span>무료 계정으로, 앞 장 따라 하기 없이도</span></div>
+<h3 class="files-h">이 장의 연습 파일 2개</h3>
+<div class="files"><div class="file"><div class="ext txt">TXT</div><div><div class="fname">ch11-비서지침-모음.txt</div><div class="fmeta"><span class="tag">[무료] 붙여 넣음(지침 칸)</span>내 비서 프로젝트 하나에 모으기(2번)</div></div><a class="dl" href="ch11/ch11-비서지침-모음.txt" download><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12"/></svg>받기</a></div><div class="file"><div class="ext txt">TXT</div><div><div class="fname">ch11-이번주-일정과-지난결정.txt</div><div class="fmeta"><span class="tag">[무료] 붙여 넣음</span>같은 따라 하기(3·5번)</div></div><a class="dl" href="ch11/ch11-이번주-일정과-지난결정.txt" download><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12"/></svg>받기</a></div></div>
+<p class="ans-link">따라 해 본 뒤에 <a href="answers.html#a11">11장 답 맞춰 보기</a>를 열어 봐요.</p>
+</div></div></section></main>
+<div class="wrap pager"><a href="part2.html"><small>← 앞</small><b>2부 · AI에게 일 맡기기</b></a><a class="next" href="end.html"><small>다음 →</small><b>끝 · 처음 듣는 말 앞에서</b></a></div>
+<footer><div class="wrap">
+<div>「매일 쓰는 AI의 답이 평범할 때」 연습 파일 · 모두 연습용으로 꾸민 자료예요. 저작권은 지은이에게 있어요.</div>
+<div><a href="https://github.com/eminoart/everyday-ai-practice">GitHub 저장소</a></div>
+</div></footer>
+</body></html>
